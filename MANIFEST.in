@@ -1,0 +1,3 @@
+include uv.lock DEPENDENCIES.tsv
+recursive-include examples *.py *.json
+recursive-include scripts *.py
